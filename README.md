@@ -32,7 +32,7 @@ For isothermal electrons and ions with Einstein relations ($\mu_\alpha / D_\alph
 
 $$D_a = \frac{D_i T_e + D_e T_i}{T_e + T_i}$$
 
-## Planned / Included Features
+## Included Features
 
 * Finite difference discretization (forward/backward/central differences)
 * Density profile evolution $n(x, t)$ and self-consistent potential / electric field tracking
